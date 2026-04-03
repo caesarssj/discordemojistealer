@@ -1,0 +1,5 @@
+node_modules/
+temp_emojis/
+yuklenecek_emojiler/
+usertoken.json
+*.zip
